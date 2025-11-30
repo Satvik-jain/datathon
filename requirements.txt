@@ -1,7 +1,17 @@
 Flask>=2.0.0
 requests>=2.25.0
-pytesseract>=0.3.8
 Pillow>=9.0.0
+python-dotenv>=1.0.0
+
+# LLM providers
+openai>=1.0.0
+google-generativeai>=0.3.0
+
+# OCR (optional fallback)
+pytesseract>=0.3.8
 pdf2image>=1.16.0
-numpy>=1.22.0
 easyocr>=1.6.0
+numpy>=1.22.0
+
+# Production server
+gunicorn>=21.0.0

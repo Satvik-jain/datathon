@@ -4,6 +4,7 @@ __pycache__/
 *.pyd
 env/
 venv/
+.venv/
 *.sqlite3
 *.db
 *.log
@@ -13,7 +14,14 @@ build/
 *.pem
 *.key
 *.crt
-*.env
+.env
 /.idea/
 /.vscode/
 *.tmp
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Test outputs
+*.test.json
